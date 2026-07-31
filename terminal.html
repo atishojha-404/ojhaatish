@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atish Ojha | Terminal</title>
+    <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="icon.jpg" />
+    <style>
+        html, body {
+            width: 100vw;
+            max-width: 100vw;
+            overflow-x: hidden;
+            box-sizing: border-box;
+        }
+        *, *::before, *::after {
+            box-sizing: inherit;
+        }
+        .game-container {
+            margin: 20px 0;
+            padding: 15px;
+            border-left: 3px solid #4CAF50;
+        }
+        .game-title {
+            color: #4CAF50;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+        .game-description {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        #terminal {
+            width: 100vw;
+            max-width: 100vw;
+            overflow-x: hidden;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        #commands {
+            width: 100vw;
+            max-width: 100vw;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+
+<body onmousedown="return false" onselectstart="return false">
+
+    <div id="terminal">
+        <a id="before"></a>
+    </div>
+    <div id="commands" onclick="$('texter').focus();">
+        <textarea id="texter" type="text" onkeyup="typeIt(this,event)"
+            onkeydown="typeIt(this, event); moveIt(this.value.length, event)" onkeypress="typeIt(this, event);"
+            autofocus></textarea>
+
+        <div id="liner">
+            <span id="typer"></span><b class="cursor" id="cursor">♫</b>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

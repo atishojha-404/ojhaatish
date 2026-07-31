@@ -1,150 +1,424 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="day">
 
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Aish Ojha | Terminal</title>
-    <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
+    <title>Atish Ojha - Backend Software Engineer</title>
+    <meta name="description"
+        content="Atish Ojha, backend software engineer in Kathmandu. Java, Spring Boot, AWS and Kubernetes. Rides bikes, reads books, walks ridgelines." />
     <link rel="icon" type="image/x-icon" href="icon.jpg" />
-    <style>
-        html, body {
-            width: 100vw;
-            max-width: 100vw;
-            overflow-x: hidden;
-            box-sizing: border-box;
-        }
-        *, *::before, *::after {
-            box-sizing: inherit;
-        }
-        .blog-list {
-            list-style: none;
-            padding: 0;
-            width: 100%;
-            max-width: 100%;
-            overflow-x: hidden;
-        }
-        .blog-list-item {
-            margin: 20px 0;
-            padding: 15px;
-            border-left: 3px solid #FFB300;
-            background: rgba(255, 179, 0, 0.05);
-            cursor: pointer;
-            transition: all 0.3s ease;
-            width: 100%;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-        .blog-list-item:hover {
-            background: rgba(255, 179, 0, 0.1);
-            transform: translateX(5px);
-        }
-        .blog-title {
-            color: #FFB300;
-            font-size: 1.2em;
-            margin-bottom: 10px;
-            display: block;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-        .blog-meta {
-            color: #666;
-            font-size: 0.9em;
-            margin-bottom: 15px;
-            display: block;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-        .blog-content {
-            color: #333;
-            line-height: 1.6;
-            display: block;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-            white-space: pre-wrap;
-        }
-        .game-container {
-            margin: 20px 0;
-            padding: 15px;
-            border-left: 3px solid #4CAF50;
-        }
-        .game-title {
-            color: #4CAF50;
-            font-size: 1.2em;
-            margin-bottom: 10px;
-        }
-        .game-description {
-            color: #666;
-            margin-bottom: 15px;
-        }
-        .blog-post {
-            margin: 20px 0;
-            padding: 20px;
-            border-left: 3px solid #FFB300;
-            background: rgba(255, 179, 0, 0.05);
-            width: 100%;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-        #terminal {
-            width: 100vw;
-            max-width: 100vw;
-            overflow-x: hidden;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-        #commands {
-            width: 100vw;
-            max-width: 100vw;
-            overflow-x: hidden;
-        }
-        .blog-post-paper {
-            background: #fdf6e3;
-            border-radius: 12px;
-            box-shadow: 0 4px 24px 0 rgba(0,0,0,0.10), 0 1.5px 4px 0 rgba(0,0,0,0.08);
-            border: 1px solid #f5e6c8;
-            font-family: 'Georgia', 'Times New Roman', Times, serif;
-            color: #3a2c13;
-            padding: 2em 2em 1.5em 2em;
-            margin: 2em 0;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
-            line-height: 1.7;
-        }
-        .blog-post-paper a,
-        .blog-content a {
-            color: #1565c0;
-            text-decoration: underline;
-            transition: color 0.2s;
-            word-break: break-all;
-        }
-        .blog-post-paper a:hover,
-        .blog-content a:hover {
-            color: #d84315;
-            text-decoration: underline;
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..700,0..100,0..1&family=Karla:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="notebook.css" />
+    <script src="notebook.js" defer></script>
 </head>
 
-<body onmousedown="return false" onselectstart="return false">
+<body>
+    <a class="skip" href="#work">Skip to content</a>
 
-    <div id="terminal">
-        <a id="before"></a>
+    <div class="texture-contours" aria-hidden="true">
+        <svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+            <path d="M-40 120 C 220 60, 420 210, 640 150 S 1040 40, 1240 130" />
+            <path d="M-40 200 C 220 140, 420 290, 640 230 S 1040 120, 1240 210" />
+            <path d="M-40 285 C 230 225, 430 375, 650 315 S 1050 205, 1240 295" />
+            <path d="M-40 380 C 240 315, 440 470, 660 405 S 1060 295, 1240 385" />
+            <path d="M-40 485 C 250 415, 450 575, 670 505 S 1070 395, 1240 485" />
+            <path d="M-40 600 C 260 525, 460 690, 680 615 S 1080 505, 1240 595" />
+            <path d="M-40 725 C 270 645, 470 815, 690 735 S 1090 625, 1240 715" />
+            <path d="M-40 860 C 280 775, 480 950, 700 865 S 1100 755, 1240 845" />
+        </svg>
     </div>
-    <div id="commands" onclick="$('texter').focus();">
-        <textarea id="texter" type="text" onkeyup="typeIt(this,event)"
-            onkeydown="typeIt(this, event); moveIt(this.value.length, event)" onkeypress="typeIt(this, event);"
-            autofocus></textarea>
+    <div class="texture-grain" aria-hidden="true"></div>
 
-        <div id="liner">
-            <span id="typer"></span><b class="cursor" id="cursor">♫</b>
+    <svg class="trail" id="trail" viewBox="0 0 24 1000" preserveAspectRatio="none" aria-hidden="true">
+        <path class="trail__base" d="M12 0 C 4 120, 20 250, 12 370 S 3 610, 12 740 S 21 890, 12 1000" />
+        <path class="trail__walked" id="trail-walked" pathLength="1"
+            d="M12 0 C 4 120, 20 250, 12 370 S 3 610, 12 740 S 21 890, 12 1000" />
+    </svg>
+
+    <div class="page">
+
+        <header class="nav">
+            <div class="wrap nav__inner">
+                <a class="nav__logo" href="#top">Atish&nbsp;Ojha</a>
+                <nav class="nav__links" aria-label="Sections">
+                    <a href="#work">Work</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#offclock">Off the clock</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="nav__tools">
+                    <button class="btn btn--ghost" type="button" data-terminal-open>
+                        <span class="btn__key" aria-hidden="true">`</span> Terminal
+                    </button>
+                    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to night theme"
+                        aria-pressed="false">
+                        <span class="icon-btn__glyph" aria-hidden="true">☾</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero" id="top">
+            <span class="stain stain--hero" aria-hidden="true"></span>
+            <div class="wrap">
+                <p class="hero__kicker" data-reveal>Kathmandu, Nepal · 27.7°N 85.3°E</p>
+                <h1 class="hero__name" data-reveal>Atish Ojha</h1>
+                <p class="hero__role" data-reveal>Backend Software Engineer</p>
+                <p class="hero__blurb lede" data-reveal>
+                    I build quiet, durable systems - Java and Spring Boot services that hold up
+                    under load, and the cloud plumbing underneath them. Three and a half years of
+                    it, mostly in the space where multi-tenant platforms meet a deadline.
+                </p>
+                <p class="hero__aside" data-reveal>
+                    Off the clock I&rsquo;m on a bike, on a ridgeline, or a cup deep in something
+                    I&rsquo;m reading.
+                </p>
+                <div class="hero__actions" data-reveal>
+                    <a class="btn btn--solid" href="#work">See the work</a>
+                    <button class="btn btn--ghost" type="button" data-terminal-open>
+                        <span class="btn__key" aria-hidden="true">`</span> Open terminal
+                    </button>
+                    <a class="btn btn--quiet" href="Ojha.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+                    <a class="btn btn--quiet" href="Ojha.pdf" download="Atish-Ojha-CV.pdf">Download</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="work">
+            <div class="wrap">
+                <p class="eyebrow" data-reveal>01 · The work</p>
+                <h2 data-reveal>Three and a half years<br />at one company, on purpose.</h2>
+                <p class="lede" data-reveal>
+                    All of it at Access Systems in Kathmandu - long enough to own the
+                    architecture I helped build, and to watch the decisions age.
+                </p>
+
+                <div class="stats" data-reveal>
+                    <div class="stat"><b>3.5+</b><span>years shipping backend</span></div>
+                    <div class="stat"><b>40%+</b><span>API latency removed</span></div>
+                    <div class="stat"><b>4-6</b><span>engineers mentored</span></div>
+                    <div class="stat"><b>3+</b><span>production microservices</span></div>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline__item" data-reveal>
+                        <div class="timeline__when">Aug 2025 - Present</div>
+                        <div class="timeline__what">
+                            <h3>Software Engineer</h3>
+                            <p class="timeline__org">Access Systems · Kathmandu</p>
+                            <ul>
+                                <li>Promoted after taking ownership of backend architecture,
+                                    technical leadership and enterprise platform development.</li>
+                                <li>Architected an <b>MCP (Model Context Protocol)</b> tool layer
+                                    letting AI agents orchestrate backend services through strongly
+                                    typed schemas.</li>
+                                <li>Designed and shipped 3+ production Java Spring Boot
+                                    microservices for multi-tenant enterprise platforms.</li>
+                                <li>Led a team of 4-6 Java and Python engineers, translating
+                                    business requirements into technical solutions.</li>
+                                <li>Cut API response times <b>40%+</b> through query optimisation,
+                                    indexing and data-layer refactoring.</li>
+                                <li>Implemented JWT authentication and RBAC across distributed
+                                    microservices for secure multi-tenant data access.</li>
+                                <li>Built time-series pipelines on ClickHouse and TimescaleDB to
+                                    ingest high-volume IoT and sensor data.</li>
+                                <li>Managed deployments across QA, UAT, Staging and Production.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline__item" data-reveal>
+                        <div class="timeline__when">Apr 2023 - Jul 2025</div>
+                        <div class="timeline__what">
+                            <h3>Junior Software Engineer</h3>
+                            <p class="timeline__org">Access Systems · Kathmandu</p>
+                            <ul>
+                                <li>Built and maintained business-critical backend services in
+                                    Java, Spring Boot, Hibernate and MySQL.</li>
+                                <li>Developed RESTful APIs, shipped new features and resolved
+                                    production issues.</li>
+                                <li>Wrote efficient SQL, stored procedures and database migrations,
+                                    and improved schema design.</li>
+                                <li>Integrated RabbitMQ and third-party services for asynchronous
+                                    processing.</li>
+                                <li>Worked with Docker, Git and Jenkins to support CI/CD.</li>
+                                <li>Contributed to secure authentication using JWT and Spring
+                                    Security.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="timeline__item" data-reveal>
+                        <div class="timeline__when">Jan - Apr 2023</div>
+                        <div class="timeline__what">
+                            <h3>Java Intern</h3>
+                            <p class="timeline__org">Access Systems · Lalitpur</p>
+                            <ul>
+                                <li>Built Spring Boot applications with RESTful APIs and MySQL,
+                                    implementing full CRUD workflows on a layered architecture.</li>
+                                <li>Applied the DTO pattern to separate business models from API
+                                    contracts.</li>
+                                <li>Integrated AWS S3 for secure file upload and download.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section" id="toolkit">
+            <span class="stain stain--kit" aria-hidden="true"></span>
+            <div class="wrap">
+                <p class="eyebrow" data-reveal>02 · Toolkit</p>
+                <h2 data-reveal>What&rsquo;s in the pack</h2>
+                <div class="kit">
+                    <div class="kit__group" data-reveal>
+                        <h3>Languages</h3>
+                        <ul class="tags">
+                            <li>Java</li><li>SQL</li><li>Python</li>
+                        </ul>
+                    </div>
+                    <div class="kit__group" data-reveal>
+                        <h3>Frameworks &amp; Libraries</h3>
+                        <ul class="tags">
+                            <li>Spring Boot</li><li>Spring Security</li><li>Spring Data JPA</li>
+                            <li>Hibernate</li><li>RESTful APIs</li><li>JWT Authentication</li>
+                        </ul>
+                    </div>
+                    <div class="kit__group" data-reveal>
+                        <h3>Cloud &amp; DevOps</h3>
+                        <ul class="tags">
+                            <li>AWS EC2</li><li>RDS</li><li>S3</li><li>SQS</li><li>SNS</li>
+                            <li>SES</li><li>Docker</li><li>Kubernetes</li><li>Jenkins</li>
+                            <li>Git</li><li>CI/CD</li>
+                        </ul>
+                    </div>
+                    <div class="kit__group" data-reveal>
+                        <h3>Databases</h3>
+                        <ul class="tags">
+                            <li>MySQL</li><li>PostgreSQL</li><li>ClickHouse</li>
+                            <li>TimescaleDB</li><li>Query optimisation</li><li>Indexing</li>
+                            <li>Schema design</li><li>Stored procedures</li>
+                        </ul>
+                    </div>
+                    <div class="kit__group" data-reveal>
+                        <h3>Architecture</h3>
+                        <ul class="tags">
+                            <li>Microservices</li><li>Multi-tenant systems</li>
+                            <li>Event-driven (RabbitMQ)</li><li>Model Context Protocol</li>
+                            <li>Distributed systems</li>
+                        </ul>
+                    </div>
+                    <div class="kit__group" data-reveal>
+                        <h3>Practices</h3>
+                        <ul class="tags">
+                            <li>Agile / Scrum</li><li>Code review</li>
+                            <li>Technical documentation</li><li>Team leadership</li>
+                            <li>Mentoring</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="creds" id="credentials">
+                    <div class="cred card" data-reveal>
+                        <p class="cred__label">Education</p>
+                        <h3>BSc (Hons) Computer Systems Engineering</h3>
+                        <p class="cred__meta">University of Sunderland in London / ISMT College
+                            · Kathmandu · Nov 2018 - Nov 2022</p>
+                    </div>
+                    <div class="cred card" data-reveal>
+                        <p class="cred__label">Certifications</p>
+                        <h3>Certified Kubernetes Application Developer</h3>
+                        <p class="cred__meta">CNCF · CKAD ·
+                            <a class="cred__link"
+                                href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-b3d428f8-aae4-41d6-9f83-c16dbb064955.pdf"
+                                target="_blank" rel="noopener">View certificate ↗</a>
+                        </p>
+                        <h3 class="cred__second">Software Architecture &amp; Design of Modern
+                            Large Scale Systems</h3>
+                        <p class="cred__meta">
+                            <a class="cred__link"
+                                href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-403d3702-97bb-4eed-b623-d5b85ce3d974.pdf"
+                                target="_blank" rel="noopener">View certificate ↗</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="wrap">
+                <p class="eyebrow" data-reveal>03 · Projects</p>
+                <h2 data-reveal>Things I&rsquo;ve built</h2>
+                <p class="lede" data-reveal>
+                    Open repositories first, then the work that lives behind a company VPN.
+                </p>
+
+                <h3 class="group-label" data-reveal>Open source</h3>
+                <a class="repo-cta card" data-reveal href="https://github.com/atishojha-404/" target="_blank"
+                    rel="noopener">
+                    <svg class="repo-cta__art" viewBox="0 0 48 48" fill="none" stroke="currentColor"
+                        stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M17 15 7 24l10 9" />
+                        <path d="m31 15 10 9-10 9" />
+                        <path d="m27 10-6 28" />
+                    </svg>
+                    <div class="repo-cta__text">
+                        <h3>Everything public lives on GitHub</h3>
+                        <p>Kept in the open, and better judged by reading it than by anything
+                            I could say here. Have a look around.</p>
+                    </div>
+                    <span class="repo-cta__go">github.com/atishojha-404 ↗</span>
+                </a>
+
+                <h3 class="group-label" data-reveal>Field work &middot; Access Systems</h3>
+                <div class="grid">
+                    <article class="proj proj--closed card" data-reveal>
+                        <h3>MCP tool layer</h3>
+                        <p>A Model Context Protocol layer letting AI agents securely orchestrate
+                            backend services through strongly typed schemas.</p>
+                        <ul class="tags tags--sm"><li>MCP</li><li>Java</li><li>AI integration</li></ul>
+                        <span class="proj__go proj__go--muted">Proprietary</span>
+                    </article>
+                    <article class="proj proj--closed card" data-reveal>
+                        <h3>Multi-tenant platform</h3>
+                        <p>3+ production Spring Boot microservices with JWT auth and RBAC for
+                            tenant-isolated enterprise data.</p>
+                        <ul class="tags tags--sm"><li>Microservices</li><li>RBAC</li><li>AWS</li></ul>
+                        <span class="proj__go proj__go--muted">Proprietary</span>
+                    </article>
+                    <article class="proj proj--closed card" data-reveal>
+                        <h3>IoT time-series pipeline</h3>
+                        <p>High-volume sensor ingestion on ClickHouse and TimescaleDB feeding
+                            downstream reporting and analytics.</p>
+                        <ul class="tags tags--sm"><li>ClickHouse</li><li>TimescaleDB</li><li>RabbitMQ</li></ul>
+                        <span class="proj__go proj__go--muted">Proprietary</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--tinted" id="offclock">
+            <span class="stain stain--off" aria-hidden="true"></span>
+            <div class="wrap">
+                <p class="eyebrow" data-reveal>04 · Off the clock</p>
+                <h2 data-reveal>What the other hours are for</h2>
+
+                <div class="grid grid--four">
+                    <div class="hobby" data-reveal>
+                        <svg class="hobby__art" viewBox="0 0 48 48" fill="none" stroke="currentColor"
+                            stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M10 20h22v10a9 9 0 0 1-9 9h-4a9 9 0 0 1-9-9V20Z" />
+                            <path d="M32 22h3a5 5 0 0 1 0 10h-3" />
+                            <path d="M8 43h28" />
+                            <path d="M17 8c-2 2.5-2 4.5 0 7M24 6c-2 2.5-2 4.5 0 7M31 8c-2 2.5-2 4.5 0 7" />
+                        </svg>
+                        <h3>Coffee</h3>
+                        <p>The first pour happens before anything else does. Most of the good
+                            decisions on that résumé were made somewhere around the second cup.</p>
+                    </div>
+
+                    <div class="hobby" data-reveal>
+                        <svg class="hobby__art" viewBox="0 0 48 48" fill="none" stroke="currentColor"
+                            stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="32" r="9" />
+                            <circle cx="36" cy="32" r="9" />
+                            <path d="m12 32 8-15h9" />
+                            <path d="m20 17 8 15" />
+                            <path d="M36 32 30 17h-4" />
+                            <path d="M17 17h6" />
+                        </svg>
+                        <h3>Riding</h3>
+                        <p>Kathmandu traffic is a distributed system with no coordinator. A long
+                            ride out of the valley is the closest thing I have to a garbage
+                            collector.</p>
+                    </div>
+
+                    <div class="hobby" data-reveal>
+                        <svg class="hobby__art" viewBox="0 0 48 48" fill="none" stroke="currentColor"
+                            stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M24 14v26" />
+                            <path d="M24 14c-3.5-3-9-4.5-16-4v26c7-.5 12.5 1 16 4" />
+                            <path d="M24 14c3.5-3 9-4.5 16-4v26c-7-.5-12.5 1-16 4" />
+                        </svg>
+                        <h3>Reading</h3>
+                        <p>Mostly non-fiction, some fiction to stay human. I read slowly and
+                            re-read the good ones - the same way I review code.</p>
+                    </div>
+
+                    <div class="hobby" data-reveal>
+                        <svg class="hobby__art" viewBox="0 0 48 48" fill="none" stroke="currentColor"
+                            stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M2 38h44" />
+                            <path d="M6 38 19 15l7 12" />
+                            <path d="m20 38 10-16 12 16" />
+                            <path d="m15 22 4 3 3.5-2.5" />
+                        </svg>
+                        <h3>Trekking</h3>
+                        <p>Nepal makes it easy to be humbled by elevation. Long walks, thin air,
+                            no signal - the best debugging environment there is.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="wrap">
+                <p class="eyebrow" data-reveal>05 · Contact</p>
+                <div class="postcard card" data-reveal>
+                    <div class="postcard__left">
+                        <h2>Send word</h2>
+                        <p>Open to backend and platform work, and always happy to talk about
+                            Spring, Kubernetes, or where to ride next.</p>
+                        <a class="btn btn--solid" href="mailto:ojhaatish11@gmail.com">
+                            ojhaatish11@gmail.com
+                        </a>
+                    </div>
+                    <div class="postcard__right">
+                        <div class="postcard__stamp" aria-hidden="true">
+                            <span>KTM</span><small>27.7°N</small>
+                        </div>
+                        <ul class="postcard__lines">
+                            <li><span>Where</span> Kathmandu, Nepal</li>
+                            <li><span>GitHub</span>
+                                <a href="https://github.com/atishojha-404/" target="_blank"
+                                    rel="noopener">atishojha-404</a></li>
+                            <li><span>LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/atish-ojha404/" target="_blank"
+                                    rel="noopener">atish-ojha404</a></li>
+                            <li><span>Résumé</span>
+                                <a href="Ojha.pdf" target="_blank" rel="noopener">Ojha.pdf ↗</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="foot">
+            <div class="wrap foot__inner">
+                <span>© 2026 Atish Ojha</span>
+                <span class="foot__hint">Press <kbd>`</kbd> for the terminal</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <div class="term" id="terminal-overlay" hidden>
+        <div class="term__scrim" data-terminal-close></div>
+        <div class="term__window" role="dialog" aria-modal="true" aria-label="Terminal">
+            <div class="term__bar">
+                <span class="term__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="term__title">visitor@ojha - terminal</span>
+                <button class="term__close" type="button" data-terminal-close>
+                    <kbd>esc</kbd> close
+                </button>
+            </div>
+            <div class="term__body" id="terminal-slot"></div>
         </div>
     </div>
-
-    <script src="blog.js"></script>
-    <script src="main.js"></script>
-
 </body>
 
 </html>
