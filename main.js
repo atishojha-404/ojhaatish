@@ -17,41 +17,43 @@ var stackoverflow = "https://stackoverflow.com/users/14428583/atish-ojha/";
 var codepen = "https://codepen.io/atish-ojha-404/";
 var email = "https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&to=" + encodeURIComponent('ojhaatish11@gmail.com');
 
-// Add projects array
+// Add projects array — mirrors the Projects section in the GUI
 projects = [
     "<br>",
-    '<span class="command">My Projects:</span>',
+    '<span class="command">Projects:</span>',
     "<br>",
-    '1. <a href="https://github.com/atishojha-404/Auth_Server" target="_blank">Auth_Server</a>',
-    '   JWT-based authentication server with Spring Boot, Spring Security, MySQL, and role-based access control.',
+    '<b>Open source</b>',
+    '   Everything public lives on GitHub — kept in the open, and better judged by',
+    '   reading it than by anything I could say here. Have a look around.',
+    '   → <a href="https://github.com/atishojha-404/" target="_blank">github.com/atishojha-404</a>',
     "<br>",
-    '2. <a href="https://github.com/atishojha-404/Core-Banking-System" target="_blank">Core-Banking-System</a>',
-    '   Full-featured banking platform: accounts, transactions, loans, reporting — with atomicity & audit trails.',
+    '<b>Field work · Access Systems</b>  <span class="color2">(proprietary)</span>',
     "<br>",
-    '3. <a href="https://github.com/atishojha-404/Human-Resource-Management-System" target="_blank">Human-Resource-Management-System</a>',
-    '   Spring Boot HR platform with REST APIs, MySQL, and modular microservice structure.',
+    '• <b>MCP tool layer</b>',
+    '   A Model Context Protocol layer letting AI agents securely orchestrate backend',
+    '   services through strongly typed schemas.',
     "<br>",
-    '4. <a href="https://github.com/atishojha-404/MySecurity-App" target="_blank">MySecurity-App</a>',
-    '   Security-focused Java application exploring Spring Security patterns.',
+    '• <b>Multi-tenant platform</b>',
+    '   3+ production Spring Boot microservices with JWT auth and RBAC for',
+    '   tenant-isolated enterprise data.',
     "<br>",
-    '5. <a href="https://github.com/atishojha-404/JourneyJournal-App" target="_blank">JourneyJournal-App</a>',
-    '   Personal journey journaling app built in Java.',
-    "<br>",
-    'View all projects → <a href="https://github.com/atishojha-404/" target="_blank">github/atishojha-404</a>',
+    '• <b>IoT time-series pipeline</b>',
+    '   High-volume sensor ingestion on ClickHouse and TimescaleDB feeding downstream',
+    '   reporting and analytics.',
     "<br>"
 ];
 
-// Add skills array
+// Add skills array — same six groups as the GUI Toolkit section
 skills = [
     "<br>",
     '<span class="command">Technical Skills:</span>',
     "<br>",
-    "• <b>Languages:</b>            Java, SQL, Python (collaboration)",
-    "• <b>Frameworks:</b>           Spring Boot, Spring Security, Spring Data JPA, Hibernate, RESTful APIs",
-    "• <b>Cloud & DevOps:</b>       AWS (EC2, RDS, S3, SQS, SNS, SES), Docker, Kubernetes (CKAD Certified), CI/CD",
-    "• <b>Databases:</b>            MySQL, PostgreSQL — query optimization, indexing, schema design",
-    "• <b>Architecture:</b>         Microservices, Multi-Tenant Systems, Event-Driven (RabbitMQ), MCP, JWT Auth",
-    "• <b>Practices:</b>            Agile/Scrum, Code Review, Technical Documentation, Cross-functional Leadership",
+    "• <b>Languages:</b>       Java, SQL, Python",
+    "• <b>Frameworks:</b>      Spring Boot, Spring Security, Spring Data JPA, Hibernate, RESTful APIs, JWT Authentication",
+    "• <b>Cloud & DevOps:</b>  AWS (EC2, RDS, S3, SQS, SNS, SES), Docker, Kubernetes (CKAD), Jenkins, Git, CI/CD",
+    "• <b>Databases:</b>       MySQL, PostgreSQL, ClickHouse, TimescaleDB — query optimization, indexing, schema design, stored procedures",
+    "• <b>Architecture:</b>    Microservices, Multi-Tenant Systems, Event-Driven (RabbitMQ), Model Context Protocol, Distributed Systems",
+    "• <b>Practices:</b>       Agile/Scrum, Code Review, Technical Documentation, Team Leadership, Mentoring",
     "<br>"
 ];
 
@@ -60,47 +62,84 @@ experience = [
     "<br>",
     '<span class="command">Work Experience:</span>',
     "<br>",
-    '<b>Software Engineer</b> — Access Systems / Sclera, Kathmandu',
-    'January 2023 – Present',
+    '<b>Software Engineer</b> — Access Systems, Kathmandu',
+    'August 2025 – Present',
     "<br>",
-    '• Architected MCP (Model Context Protocol) tool layer enabling AI orchestration over backend services.',
-    '• Delivered production-grade microservices for multi-tenant enterprise platforms.',
-    '• Led cross-functional teams (Java & Python devs) — architecture, specs, and delivery.',
-    '• Reduced API response time by <b>40%+</b> via query optimization, indexing & data-layer refactoring.',
-    '• Redesigned MySQL schemas for data integrity, performance, and audit-readiness.',
-    '• Implemented JWT auth + RBAC across microservices in a multi-tenant environment.',
-    '• Integrated AWS (EC2, RDS, S3, SQS, SNS, SES) for cloud-native, fault-tolerant infrastructure.',
-    '• Led end-to-end environment management across QA, UAT, staging and production.',
+    '• Promoted after taking ownership of backend architecture, technical leadership and enterprise platform development.',
+    '• Architected an <b>MCP (Model Context Protocol)</b> tool layer letting AI agents securely orchestrate backend services through strongly typed schemas.',
+    '• Designed and shipped 3+ production Java Spring Boot microservices for multi-tenant enterprise platforms.',
+    '• Led a team of 4–6 Java and Python engineers, translating business requirements into scalable technical solutions.',
+    '• Cut API response times by <b>40%+</b> through query optimization, database indexing and data-layer refactoring.',
+    '• Redesigned MySQL schemas to improve data integrity and optimize complex reporting and transactional workloads.',
+    '• Implemented JWT authentication and RBAC across distributed microservices for secure multi-tenant data access.',
+    '• Built time-series data pipelines on ClickHouse and TimescaleDB to ingest high-volume IoT and sensor data.',
+    '• Built cloud-native services on AWS (EC2, RDS, S3, SQS, SNS, SES) for scalable, event-driven applications.',
+    '• Managed deployments across QA, UAT, Staging and Production environments.',
+    "<br>",
+    '<b>Junior Software Engineer</b> — Access Systems, Kathmandu',
+    'April 2023 – July 2025',
+    "<br>",
+    '• Developed and maintained business-critical backend services in Java, Spring Boot, Hibernate and MySQL.',
+    '• Built and enhanced RESTful APIs, shipping new features and resolving production issues.',
+    '• Wrote efficient SQL, stored procedures and database migrations while improving schema design.',
+    '• Integrated RabbitMQ and other third-party services to support asynchronous processing.',
+    '• Worked with Docker, Git and Jenkins to support CI/CD pipelines and streamline deployments.',
+    '• Contributed to secure authentication using JWT and Spring Security.',
     "<br>",
     '<b>Java Intern</b> — Access Systems, Lalitpur',
     'January 2023 – April 2023',
     "<br>",
-    '• Built Spring Boot RESTful APIs with CRUD operations, MySQL integration, and DTO patterns.',
-    '• Integrated AWS S3 for scalable, secure file storage.',
-    "<br>",
-    '<b>Data Entry Specialist</b> — CloudFactory, Kathmandu',
-    'November 2022 – April 2023',
-    "<br>",
-    '• Documented repeatable data annotation processes ensuring traceability for structured data pipelines.',
+    '• Built Spring Boot applications with RESTful APIs and MySQL, implementing full CRUD workflows on a layered architecture.',
+    '• Applied the DTO pattern to separate business models from API contracts.',
+    '• Integrated AWS S3 for scalable, secure file upload and download.',
     "<br>"
 ];
 
-// Certifications
+// Credentials — mirrors the Credentials block in the GUI
 certifications = [
+    "<br>",
+    '<span class="command">Education:</span>',
+    "<br>",
+    '🎓 <b>BSc (Hons) Computer Systems Engineering</b>',
+    '   University of Sunderland in London / ISMT College, Kathmandu',
+    '   November 2018 – November 2022',
     "<br>",
     '<span class="command">Certifications:</span>',
     "<br>",
     '🏆 <b>Kubernetes Certified Application Developer (CKAD)</b> — CNCF',
-    '   <a href="https://www.credly.com/users/atish-ojha" target="_blank">View Certificate →</a>',
+    '   <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-b3d428f8-aae4-41d6-9f83-c16dbb064955.pdf" target="_blank" rel="noopener">View Certificate →</a>',
     "<br>",
     '📜 <b>Software Architecture & Design of Modern Large Scale Systems</b>',
-    '   <a href="https://www.udemy.com/certificate/UC-atish-ojha/" target="_blank">View Certificate →</a>',
+    '   <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-403d3702-97bb-4eed-b623-d5b85ce3d974.pdf" target="_blank" rel="noopener">View Certificate →</a>',
+    "<br>"
+];
+
+// Off the clock — mirrors the Off the clock section in the GUI
+offclock = [
+    "<br>",
+    '<span class="command">Off the clock:</span>',
+    "<br>",
+    '☕ <b>Coffee</b>',
+    '   The first pour happens before anything else does. Most of the good decisions',
+    '   on that résumé were made somewhere around the second cup.',
+    "<br>",
+    '🚲 <b>Riding</b>',
+    '   Kathmandu traffic is a distributed system with no coordinator. A long ride out',
+    '   of the valley is the closest thing I have to a garbage collector.',
+    "<br>",
+    '📖 <b>Reading</b>',
+    '   Mostly non-fiction, some fiction to stay human. I read slowly and re-read the',
+    '   good ones — the same way I review code.',
+    "<br>",
+    '⛰️ <b>Trekking</b>',
+    '   Nepal makes it easy to be humbled by elevation. Long walks, thin air, no',
+    '   signal — the best debugging environment there is.',
     "<br>"
 ];
 
 whoareyou = [
     "<br>",
-    '<span class="whoareyou">Hey! I\'m <b>Atish Ojha</b> — a Backend Software Engineer based in Kathmandu, Nepal, with 3+ years of experience building scalable, high-performance microservices and enterprise-grade systems using <b>Java</b> and <b>Spring Boot</b>.<br><br>I currently work at <b>Access Systems / Sclera</b>, where I\'ve architected AI-integrated backend systems using Model Context Protocol (MCP), led cross-functional engineering teams, and reduced API response times by 40%+ through strategic query optimization and database redesign.<br><br>My cloud toolbelt includes <b>AWS</b> (EC2, RDS, S3, SQS, SNS, SES), <b>Docker</b>, and <b>Kubernetes</b> — I\'m a CKAD-certified engineer. I love designing secure multi-tenant platforms, event-driven architectures, and anything that handles data at scale.<br><br>I hold a BSc (Hons) in Computer Systems Engineering from the <b>University of Sunderland</b> (via ISMT College, Kathmandu).<br><br>Type <b>experience</b>, <b>skills</b>, <b>projects</b>, or <b>blog</b> to explore more. Or just say hi — I\'m always open to a good conversation.</span>',
+    '<span class="whoareyou">Hey! I\'m <b>Atish Ojha</b> — a Backend Software Engineer based in Kathmandu, Nepal, with <b>3.5+ years</b> of experience building scalable, high-performance microservices and enterprise-grade systems using <b>Java</b> and <b>Spring Boot</b>.<br><br>All of it has been at <b>Access Systems</b> — I joined as a Java intern in January 2023 and was promoted to Software Engineer in August 2025 after taking ownership of the backend architecture. There I architected an AI-integrated tool layer using <b>Model Context Protocol (MCP)</b>, led a team of 4–6 Java and Python engineers, and cut API response times by 40%+ through query optimization, indexing and data-layer refactoring.<br><br>My cloud toolbelt includes <b>AWS</b> (EC2, RDS, S3, SQS, SNS, SES), <b>Docker</b>, and <b>Kubernetes</b> — I\'m a CKAD-certified engineer. I like secure multi-tenant platforms, event-driven architectures, and time-series data at volume (ClickHouse, TimescaleDB).<br><br>I hold a BSc (Hons) in Computer Systems Engineering from the <b>University of Sunderland</b> (via ISMT College, Kathmandu).<br><br>Type <b>experience</b>, <b>skills</b>, <b>projects</b> or <b>offclock</b> to explore more. Or just say hi — I\'m always open to a good conversation.</span>',
     "<br>"
 ];
 
@@ -137,19 +176,19 @@ help = [
     '<span class="command">experience</span>        Work experience & timeline.',
     '<span class="command">skills</span>            Technical skills & stack.',
     '<span class="command">projects</span>          View my projects.',
-    '<span class="command">certifications</span>    Certifications & credentials.',
-    '<span class="command">blog</span>              View blog posts.',
+    '<span class="command">certifications</span>    Education & credentials.',
+    '<span class="command">offclock</span>          Coffee, bikes, books, mountains.',
     '<span class="command">social</span>            List of Social Networks.',
     '<span class="command">email</span>             Feel free to email😇',
     '<span class="command">view</span>              View resume in new tab.',
     '<span class="command">download</span>          Download resume.',
     '<span class="command">whoami</span>            Who are you?',
     '<span class="command">welcome</span>           Display welcome message.',
-    '<span class="command">gui</span>               Graphical Mode.',
+    '<span class="command">gui</span>               Close the terminal, back to the GUI.',
     '<span class="command">history</span>           View command history.',
     '<span class="command">reload</span>            Reload terminal.',
     '<span class="command">clear</span>             Clear terminal.',
-    '<span class="command">exit</span>              Close terminal👾',
+    '<span class="command">exit</span>              Close the terminal👾',
     "<br>"
 ];
 
@@ -195,6 +234,16 @@ setTimeout(function () {
 }, 100);
 
 window.addEventListener("keyup", enterKey);
+
+// Esc closes the terminal when it is embedded in the GUI overlay. Handled here,
+// inside the frame's own document, so it works even when the parent cannot
+// reach in to attach a listener (opaque origins, e.g. file://).
+window.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && window.parent !== window) {
+        e.preventDefault();
+        dismissTerminal();
+    }
+});
 
 
 
@@ -244,6 +293,41 @@ function newTab(link) {
         const absoluteLink = window.location.origin + basePath + link;
         window.open(absoluteLink, "_blank");
     }, 500);
+}
+
+// Shut the terminal down. Used by both `exit` and `gui`.
+// Embedded in the GUI overlay: ask the parent page to close it.
+// Standalone tab: window.close() only works when the tab was opened by script,
+// so if the browser refuses, fall back to the GUI instead of stranding them.
+// Shut the terminal down immediately — no message, no wait.
+// Used by Esc, which should feel like an instant dismissal.
+function dismissTerminal() {
+    if (window.parent !== window) {
+        // targetOrigin "*" on purpose: over file:// (and any opaque origin) the
+        // frame's origin is "null" and an origin-matched post is silently dropped.
+        // The payload is just a close signal, so there is nothing to leak.
+        window.parent.postMessage({ type: "close-terminal" }, "*");
+        return;
+    }
+
+    // Standalone tab: window.close() only works when the tab was opened by
+    // script, so fall back to the GUI if the browser refuses.
+    window.close();
+    setTimeout(function () {
+        if (!window.closed) {
+            window.location.href =
+                window.location.protocol === "file:" ? "index.html" : "/";
+        }
+    }, 250);
+}
+
+// Print a sign-off, let it finish typing, then close. Used by `exit` and `gui`.
+var LINE_DELAY = 80;                     // addLine's own scheduling delay
+var TYPING_MS = 620;                     // the 0.5s typing animation in style.css, plus a beat
+
+function closeTerminal(message) {
+    addLine(message, "color2", LINE_DELAY);
+    setTimeout(dismissTerminal, LINE_DELAY + TYPING_MS);
 }
 
 function addLine(text, style, time) {
@@ -313,8 +397,7 @@ function commander(cmd) {
             loopLines(welcome, "", 80);
             break;
         case "gui":
-            addLine("Opening GUI version...", "color2", 80);
-            newTab("/gui.html")
+            closeTerminal("Closing terminal, back to the GUI...");
             break;
         case "history":
             addLine("<br>", "", 0);
@@ -333,15 +416,9 @@ function commander(cmd) {
         case "certifications":
             loopLines(certifications, "color2 margin", 80);
             break;
-        case "blog":
-            if (parts.length === 1) {
-                displayBlogList(getAllPosts());
-            } else if (parts[1] === "read" && parts[2]) {
-                const post = blogPosts.find(p => p.id === parseInt(parts[2]));
-                displayBlogPost(post);
-            } else {
-                addLine("Invalid blog command. Use 'blog' to see all posts.", "error", 80);
-            }
+        case "offclock":
+        case "interests":
+            loopLines(offclock, "color2 margin", 80);
             break;
         case "clear":
             setTimeout(function () {
@@ -353,9 +430,9 @@ function commander(cmd) {
             addLine("Reloading...", 80);
             location.reload();
             break;
+        // exit and gui both do exactly what the ✕ button and Esc do
         case "exit":
-            addLine("Closing...", 80);
-            window.location.replace('https://www.google.com');
+            closeTerminal("Closing terminal...");
             break;
         // socials
         case "instagram":
@@ -384,14 +461,14 @@ function commander(cmd) {
             break;
         case "view":
             addLine("Opening resume in new tab...", "color2", 80);
-            const viewResumeLink = "Atish_Ojha_Resume.pdf";
+            const viewResumeLink = "Ojha.pdf";
             window.open(viewResumeLink, '_blank');
             break;
         case "download":
             addLine("Initiating resume download...", "color2", 80);
             const currentPath = window.location.pathname;
             const basePath = currentPath.substring(0, currentPath.lastIndexOf('/') + 1);
-            const resumeLink = window.location.origin + basePath + "Atish_Ojha_Resume.pdf";
+            const resumeLink = window.location.origin + basePath + "Ojha.pdf";
             
             // Use fetch to get the file and force download
             fetch(resumeLink)
@@ -472,32 +549,4 @@ function moveIt(count, e) {
 
 function alert(txt) {
     console.log(txt);
-}
-
-function displayBlogList(posts) {
-    let output = ["<br>"];
-    posts.forEach(post => {
-        output.push(
-            `<div class="blog-list-item" onclick="commander('blog read ${post.id}')">
-                <span class="blog-title">${post.title}</span><br>
-                <span class="blog-meta">${post.date} | ${post.category}</span>
-            </div>`
-        );
-    });
-    output.push("<br>");
-    loopLines(output, "color2 margin", 80);
-}
-
-function displayBlogPost(post) {
-    if (!post) {
-        addLine("Blog post not found.", "error", 80);
-        return;
-    }
-    
-    let output = [
-        "<br>",
-        `<div class=\"blog-post-paper\">\n  <div class=\"blog-title\">${post.title}</div>\n  <div class=\"blog-meta\">${post.date} | ${post.category}</div>\n  <div class=\"blog-content\">${post.content}</div>\n</div>`,
-        "<br>"
-    ];
-    loopLines(output, "color2 margin", 80);
 }
